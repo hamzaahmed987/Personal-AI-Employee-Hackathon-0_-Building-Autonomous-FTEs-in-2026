@@ -1,0 +1,5 @@
+# AI Employee Dependencies
+# Install with: pip install --break-system-packages -r requirements.txt
+# Or use a virtual environment: python3 -m venv .venv && source .venv/bin/activate
+
+watchdog>=4.0.0
